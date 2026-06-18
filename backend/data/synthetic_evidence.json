@@ -1,0 +1,66 @@
+[
+  {
+    "source": "demo-chat-export-A",
+    "content_type": "message",
+    "timestamp": "2026-06-10T21:45:00+05:30",
+    "actor": "alias_northstar",
+    "content": "Alex Stone moved the conversation off platform and asked to use encrypted chat. Device DEV-A91X seen from IP 10.12.5.44 near Metro Mall.",
+    "metadata": {"device": "DEV-A91X", "ip": "10.12.5.44", "account": "alias_northstar", "location": "Metro Mall", "hour": 21, "source_reliability": "medium"}
+  },
+  {
+    "source": "demo-wallet-ledger",
+    "content_type": "transaction_note",
+    "timestamp": "2026-06-11T00:38:00+05:30",
+    "actor": "wallet_demo_778",
+    "content": "Cash only note references drop location at North Station. Contact phone 555-013-4488 and email relay.safe-demo@example.org.",
+    "metadata": {"device": "PHONE-Q77", "ip": "172.16.4.21", "account": "wallet_demo_778", "location": "North Station", "hour": 0, "source_reliability": "high"}
+  },
+  {
+    "source": "demo-forum-scrape",
+    "content_type": "post",
+    "timestamp": "2026-06-11T02:12:00+05:30",
+    "actor": "river_proxy",
+    "content": "Jordan Vale mentioned a burner phone, VPN, and delete logs after the meet tonight. Device DEV-A91X reused.",
+    "metadata": {"device": "DEV-A91X", "ip": "10.12.5.44", "account": "river_proxy", "location": "Harbor Cafe", "hour": 2, "source_reliability": "medium"}
+  },
+  {
+    "source": "demo-device-log",
+    "content_type": "metadata",
+    "timestamp": "2026-06-12T18:04:00+05:30",
+    "actor": "system_ingest",
+    "content": "Device PHONE-Q77 associated with Taylor Reed and account relay.safe-demo@example.org. Repeated contact observed from Civic Park.",
+    "metadata": {"device": "PHONE-Q77", "ip": "192.168.9.10", "account": "relay.safe-demo@example.org", "location": "Civic Park", "hour": 18, "source_reliability": "high"}
+  },
+  {
+    "source": "demo-media-index",
+    "content_type": "media",
+    "timestamp": "2026-06-13T23:20:00+05:30",
+    "actor": "unknown_uploader",
+    "content": "Synthetic demo image item flagged for specialist verification. Metadata references device CAM-Z19 and location Old Market.",
+    "metadata": {"device": "CAM-Z19", "ip": "10.88.1.50", "account": "unknown_uploader", "location": "Old Market", "hour": 23, "media_type": "image", "source_reliability": "low"}
+  },
+  {
+    "source": "demo-chat-export-B",
+    "content_type": "message",
+    "timestamp": "2026-06-14T01:05:00+05:30",
+    "actor": "alias_northstar",
+    "content": "Meet tonight at Riverfront Arcade. Use new device DEV-R22K and private channel. Morgan Quinn was referenced by name.",
+    "metadata": {"device": "DEV-R22K", "ip": "172.16.4.21", "account": "alias_northstar", "location": "Riverfront Arcade", "hour": 1, "source_reliability": "high"}
+  },
+  {
+    "source": "demo-image-ocr-intake",
+    "content_type": "image",
+    "timestamp": "2026-06-14T22:18:00+05:30",
+    "actor": "media_drop_demo",
+    "content": "Synthetic image placeholder: signboard and chat screenshot mock queued for OCR. Metadata links CAM-Z19 to Old Market and account media.drop@example.org.",
+    "metadata": {"device": "CAM-Z19", "ip": "10.88.1.50", "account": "media.drop@example.org", "location": "Old Market", "hour": 22, "media_type": "image", "source_reliability": "medium", "ocr_status": "queued"}
+  },
+  {
+    "source": "demo-audio-transcript-intake",
+    "content_type": "audio",
+    "timestamp": "2026-06-15T00:26:00+05:30",
+    "actor": "audio_clip_demo",
+    "content": "Synthetic audio placeholder references delete logs, new device DEV-R22K, and North Station. Transcript analysis is queued for future speech-to-text.",
+    "metadata": {"device": "PHONE-Q77", "ip": "172.16.4.21", "account": "audio_clip_demo", "location": "North Station", "hour": 0, "media_type": "audio", "source_reliability": "medium", "transcript_status": "queued"}
+  }
+]

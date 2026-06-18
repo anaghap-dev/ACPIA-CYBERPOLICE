@@ -1,0 +1,48 @@
+version: "3.9"
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - acpia_mongo:/data/db
+  backend:
+    build: ../backend
+    environment:
+      - MONGODB_URI=mongodb://mongo:27017
+      - DATABASE_NAME=acpia
+      - CORS_ORIGINS=http://localhost:5173,http://localhost:3000
+      - CHROMA_PATH=/app/data/chroma
+      - NEO4J_URI=bolt://neo4j:7687
+      - NEO4J_USER=neo4j
+      - NEO4J_PASSWORD=acpia-demo-password
+      - REQUIRE_HUMAN_APPROVAL=true
+      - APPROVAL_RISK_THRESHOLD=High
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mongo
+      - neo4j
+    volumes:
+      - acpia_chroma:/app/data/chroma
+  neo4j:
+    image: neo4j:5-community
+    environment:
+      - NEO4J_AUTH=neo4j/acpia-demo-password
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - acpia_neo4j:/data
+  frontend:
+    build: ../frontend
+    environment:
+      - VITE_API_BASE_URL=http://localhost:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+volumes:
+  acpia_mongo:
+  acpia_chroma:
+  acpia_neo4j:

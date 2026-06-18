@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "acpia-evidence": {
+      "command": "python",
+      "args": ["-m", "app.mcp.evidence_server"],
+      "cwd": "./backend"
+    },
+    "acpia-timeline": {
+      "command": "python",
+      "args": ["-m", "app.mcp.timeline_server"],
+      "cwd": "./backend"
+    },
+    "acpia-graph": {
+      "command": "python",
+      "args": ["-m", "app.mcp.graph_server"],
+      "cwd": "./backend"
+    },
+    "acpia-risk": {
+      "command": "python",
+      "args": ["-m", "app.mcp.risk_server"],
+      "cwd": "./backend"
+    }
+  }
+}
